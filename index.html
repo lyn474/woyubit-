@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
-<title>우유빛의원 라이브커머스 성과 리포트 — 7/14 방송 효과 분석</title>
+<title>우유빛의원 라이브 방송 성과 리포트 — 7/14 방송 효과 분석</title>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/chartjs-plugin-annotation/3.0.1/chartjs-plugin-annotation.min.js"></script>
 <style>
@@ -49,6 +49,10 @@
   td.event-name { text-align:left; white-space:normal; min-width:200px; }
   tbody tr:last-child td { border-bottom:none; }
   tr.ratio-row td { background:#faf6f0; font-weight:700; color:var(--accent); }
+  tr.row-positive td { background:#e3f1ea; }
+  tr.row-positive td.event-name { font-weight:700; color:var(--paid); }
+  tr.row-warning td { background:#fdeceb; }
+  tr.row-warning td.event-name { font-weight:700; color:#c0392b; }
   td.col-hl { background:var(--highlight) !important; font-weight:700; }
   th.col-hl { background:#ffdfb0 !important; }
   tr.total-row td { background:#f4f2ec; font-weight:700; border-top:2px solid var(--line); }
@@ -82,26 +86,26 @@
 <div class="wrap">
 
 <header>
-  <div class="eyebrow">Live Commerce Performance</div>
-  <h1>우유빛의원 라이브커머스 성과 리포트</h1>
-  <p>26.07.14(화) 18시 라이브 방송 효과 분석 — 방송 전후 5일 + 작년 동기간 비교 · 작성일 2026-07-21</p>
+  <div class="eyebrow">강남언니 Live</div>
+  <h1>우유빛의원 라이브 방송 성과 리포트</h1>
+  <p>26.07.14(화) 18시 라이브 방송 효과 분석 — 방송 전후 비교 + 작년 동기간 비교 · 작성일 2026-07-21</p>
 </header>
 
 <div class="highlight-box">
   <h2>방송, 효과가 있었는가?</h2>
   <div class="big-stat-row">
-    <div class="big-stat"><div class="num">2.85x</div><div class="label">방송당일 이벤트 조회수 (전년比)</div></div>
-    <div class="big-stat"><div class="num">3.15x</div><div class="label">방송당일 상담신청 (전년比)</div></div>
-    <div class="big-stat"><div class="num">9.17x</div><div class="label">방송당일 병원·의사페이지 조회 (전년比)</div></div>
+    <div class="big-stat"><div class="num">3.01x</div><div class="label">방송당일 이벤트 조회수 (전년比, 요일 맞춤)</div></div>
+    <div class="big-stat"><div class="num">2.05x</div><div class="label">방송당일 상담신청 (전년比, 요일 맞춤)</div></div>
+    <div class="big-stat"><div class="num">6.96x</div><div class="label">방송당일 병원·의사페이지 조회 (전년比, 요일 맞춤)</div></div>
     <div class="big-stat total-value"><div class="num">1,641만원</div><div class="label">7/14 당일 총가치 (확정 764만원 + 잠재 877만원)</div></div>
   </div>
   <ul>
-    <li><b>방송 전(1.66x~1.87x)과 비교해도 방송 당일(2.85x~3.15x)이 확연히 더 높음</b> — 원래 있던 연간 성장 추세를 걷어내고 봐도 방송 자체의 순수 효과가 뚜렷하게 존재</li>
-    <li>병원·의사페이지 조회가 방송 당일 <b>9.17배</b>까지 튀는 게 가장 극적인 변화 — 병원명을 직접 검색해서 들어온 유입이 평소보다 훨씬 많았다는 뜻</li>
-    <li>방송 후 5일(7/15~19, 1.24x~1.35x)은 방송 전 수준으로 대체로 복귀 — <b>효과가 방송 당일에 집중, 여러 날 지속되는 잔여효과(halo)는 크지 않음</b> (단, 병원·의사페이지 PU는 3.02x로 다소 남아있음)</li>
+    <li><b>방송 전(1.44x~1.63x)과 비교해도 방송 당일(2.05x~3.01x)이 확연히 더 높음</b> — 원래 있던 연간 성장 추세를 걷어내고 봐도 방송 자체의 순수 효과가 뚜렷하게 존재 (작년 7/14는 월요일, 올해 7/14는 화요일이라 요일을 맞춰 작년 날짜를 하루씩 밀려서 비교)</li>
+    <li>병원·의사페이지 조회가 방송 당일 <b>6.96배</b>까지 튀는 게 가장 극적인 변화 — 병원명을 직접 검색해서 들어온 유입이 평소보다 훨씬 많았다는 뜻</li>
+    <li>병원·의사페이지 조회(6.96x)에는 개별 원장님 페이지 유입도 포함 — 이재운 원장님만 떼어보면 <b>CRM 1차 발송일(7/9)에 10→49건(약 5배)</b>, <b>라이브 방송일(7/14)에 24→53건(약 2.2배)</b> 스파이크 (차트에서는 병원·의사 막대와 겹치지 않게 분리해서 표시)</li>
+    <li>방송 후 5일(1.40x~1.67x)은 방송 전 수준으로 대체로 복귀 — <b>효과가 방송 당일에 집중, 여러 날 지속되는 잔여효과는 뚜렷하게 체감되지 않음</b> (병원·의사페이지는 PU 3.45x·SU 5.00x로 다소 남아있는 편)</li>
     <li>18시(방송 시작) 한 시간에 하루 상담신청의 39%가 몰렸고, 그 시간 결제전환율(69%)도 하루 중 가장 높았음</li>
     <li>7/14 하루 <b>확정 결제 764만원(19건)</b> + 아직 결제 안 된 <b>상담신청 잠재가치 877만원(22건)</b> — 잠재가치가 확정매출보다 커서 후속 컨택이 중요</li>
-    <li>병원·의사페이지 조회(9.17x)에는 개별 원장님 페이지 유입도 포함 — 이재운 원장님만 떼어보면 <b>CRM 1차 발송일(7/9)에 10→49건(약 5배)</b>, <b>라이브 방송일(7/14)에 24→53건(약 2.2배)</b> 스파이크 (차트에서는 병원·의사 막대와 겹치지 않게 분리해서 표시)</li>
   </ul>
 </div>
 
@@ -113,25 +117,25 @@
 
 <section>
   <div class="section-head"><span class="num-badge">2</span><h2>방송 전 · 당일 · 후 비교</h2></div>
-  <p class="desc">방송 전(7/9~13 5일평균) · 방송 당일(7/14) · 방송 후(7/15~19 5일평균), 작년 동일 날짜 대비</p>
+  <p class="desc">방송 전(7/9~13) · 방송 당일(7/14) · 방송 후(7/15~19), 작년은 <b>요일을 맞춰</b> 하루씩 밀린 날짜(7/10~14 · 7/15 · 7/16~20)로 비교 — 작년 7/14는 월요일, 올해 7/14는 화요일이라 요일 기준 통일</p>
   <div class="table-scroll">
   
 <table>
-<thead><tr><th rowspan="2">구분</th><th colspan="2">방송 전 (7/9~13 5일평균)</th><th colspan="2" class="col-hl">방송 당일 (7/14)</th><th colspan="2">방송 후 (7/15~19 5일평균)</th></tr>
+<thead><tr><th rowspan="2">구분</th><th colspan="2">방송 전 (올해 7/9~13 · 작년 7/10~14)</th><th colspan="2" class="col-hl">방송 당일 (올해 7/14 · 작년 7/15)</th><th colspan="2">방송 후 (올해 7/15~19 · 작년 7/16~20)</th></tr>
 <tr><th>이벤트조회</th><th>병원·의사</th><th class="col-hl">이벤트조회</th><th class="col-hl">병원·의사</th><th>이벤트조회</th><th>병원·의사</th></tr></thead>
 <tbody>
-<tr><td>작년 PU(일평균)</td><td>459</td><td>42</td><td class="col-hl">556</td><td class="col-hl">41</td><td>469</td><td>41</td></tr>
+<tr><td>작년 PU(일평균)</td><td>467</td><td>41</td><td class="col-hl">527</td><td class="col-hl">54</td><td>451</td><td>36</td></tr>
 <tr><td>올해 PU(일평균)</td><td>762</td><td>177</td><td class="col-hl">1,586</td><td class="col-hl">376</td><td>631</td><td>125</td></tr>
-<tr class="ratio-row"><td>올해/작년 배수</td><td>1.66x</td><td>4.25x</td><td class="col-hl">2.85x</td><td class="col-hl">9.17x</td><td>1.35x</td><td>3.02x</td></tr>
-<tr><td>작년 SU(일평균)</td><td>6.0</td><td>1.2</td><td class="col-hl">13</td><td class="col-hl">1</td><td>12.4</td><td>0.2</td></tr>
+<tr class="ratio-row"><td>올해/작년 배수</td><td>1.63x</td><td>4.34x</td><td class="col-hl">3.01x</td><td class="col-hl">6.96x</td><td>1.40x</td><td>3.45x</td></tr>
+<tr><td>작년 SU(일평균)</td><td>7.8</td><td>1.4</td><td class="col-hl">20</td><td class="col-hl">0</td><td>9.2</td><td>0.4</td></tr>
 <tr><td>올해 SU(일평균)</td><td>11.2</td><td>3.8</td><td class="col-hl">41</td><td class="col-hl">6</td><td>15.4</td><td>2.0</td></tr>
-<tr class="ratio-row"><td>올해/작년 배수</td><td>1.87x</td><td>3.17x</td><td class="col-hl">3.15x</td><td class="col-hl">6.00x</td><td>1.24x</td><td>10.00x</td></tr>
+<tr class="ratio-row"><td>올해/작년 배수</td><td>1.44x</td><td>2.71x</td><td class="col-hl">2.05x</td><td class="col-hl">해당없음(작년 0건)</td><td>1.67x</td><td>5.00x</td></tr>
 </tbody>
 </table>
 
 <p class="desc" style="margin-top:18px;">이재운 원장님 페이지 조회수(PU) — 작년 비교 데이터 없음</p>
 <table>
-<thead><tr><th>구분</th><th>방송 전 (7/9~13 5일평균)</th><th class="col-hl">방송 당일 (7/14)</th><th>방송 후 (7/15~19 5일평균)</th></tr></thead>
+<thead><tr><th>구분</th><th>방송 전 (7/9~13)</th><th class="col-hl">방송 당일 (7/14)</th><th>방송 후 (7/15~19)</th></tr></thead>
 <tbody>
 <tr><td>이재운 원장님 PU(평균)</td><td>25.2</td><td class="col-hl">53</td><td>8.8</td></tr>
 </tbody>
@@ -232,81 +236,81 @@
 </div>
 </div>
 <div>
-<div class="col-label">25.07.15 (작년 동요일) — 확정 결제금액 데이터 없음(작년 메모 형식 차이)</div>
+<div class="col-label">25.07.15 (작년 동요일) — 확정 결제금액 확인됨(수기 확인)</div>
 <div class="table-scroll">
 <table class="accordion-table">
-<thead><tr><th>시간대</th><th>총건수</th><th>앱결제</th><th>상담신청</th><th>상담신청 잠재가치</th><th></th></tr></thead>
+<thead><tr><th>시간대</th><th>총건수</th><th>앱결제</th><th>상담신청</th><th>확정 결제금액</th><th>상담신청 잠재가치</th><th></th></tr></thead>
 <tbody>
 <tr class="hour-row" data-target="detail-25-0" data-count="0">
-<td>00시</td><td>0</td><td>0</td><td>0</td><td>0원</td><td class="chevron"></td>
+<td>00시</td><td>0</td><td>0</td><td>0</td><td>0원</td><td>0원</td><td class="chevron"></td>
 </tr><tr class="hour-row" data-target="detail-25-1" data-count="0">
-<td>01시</td><td>0</td><td>0</td><td>0</td><td>0원</td><td class="chevron"></td>
+<td>01시</td><td>0</td><td>0</td><td>0</td><td>0원</td><td>0원</td><td class="chevron"></td>
 </tr><tr class="hour-row" data-target="detail-25-2" data-count="0">
-<td>02시</td><td>0</td><td>0</td><td>0</td><td>0원</td><td class="chevron"></td>
+<td>02시</td><td>0</td><td>0</td><td>0</td><td>0원</td><td>0원</td><td class="chevron"></td>
 </tr><tr class="hour-row" data-target="detail-25-3" data-count="0">
-<td>03시</td><td>0</td><td>0</td><td>0</td><td>0원</td><td class="chevron"></td>
+<td>03시</td><td>0</td><td>0</td><td>0</td><td>0원</td><td>0원</td><td class="chevron"></td>
 </tr><tr class="hour-row" data-target="detail-25-4" data-count="0">
-<td>04시</td><td>0</td><td>0</td><td>0</td><td>0원</td><td class="chevron"></td>
+<td>04시</td><td>0</td><td>0</td><td>0</td><td>0원</td><td>0원</td><td class="chevron"></td>
 </tr><tr class="hour-row" data-target="detail-25-5" data-count="0">
-<td>05시</td><td>0</td><td>0</td><td>0</td><td>0원</td><td class="chevron"></td>
+<td>05시</td><td>0</td><td>0</td><td>0</td><td>0원</td><td>0원</td><td class="chevron"></td>
 </tr><tr class="hour-row" data-target="detail-25-6" data-count="0">
-<td>06시</td><td>0</td><td>0</td><td>0</td><td>0원</td><td class="chevron"></td>
+<td>06시</td><td>0</td><td>0</td><td>0</td><td>0원</td><td>0원</td><td class="chevron"></td>
 </tr><tr class="hour-row" data-target="detail-25-7" data-count="0">
-<td>07시</td><td>0</td><td>0</td><td>0</td><td>0원</td><td class="chevron"></td>
+<td>07시</td><td>0</td><td>0</td><td>0</td><td>0원</td><td>0원</td><td class="chevron"></td>
 </tr><tr class="hour-row" data-target="detail-25-8" data-count="1">
-<td>08시</td><td>1</td><td>0</td><td>1</td><td>274,900원</td><td class="chevron">▾</td>
-</tr><tr class="detail-block" id="detail-25-8" style="display:none;"><td colspan="6">
+<td>08시</td><td>1</td><td>0</td><td>1</td><td>0원</td><td>274,900원</td><td class="chevron">▾</td>
+</tr><tr class="detail-block" id="detail-25-8" style="display:none;"><td colspan="7">
 <table class="inner-table"><thead><tr><th>이벤트</th><th>구분</th><th>건수</th><th>결제/잠재금액</th></tr></thead><tbody><tr><td class='event-name'>환공포 리쥬란힐러</td><td class='consult'>상담신청</td><td>1건</td><td class='potential'>274,900원(잠재)</td></tr></tbody></table>
 </td></tr><tr class="hour-row" data-target="detail-25-9" data-count="1">
-<td>09시</td><td>1</td><td>0</td><td>1</td><td>274,900원</td><td class="chevron">▾</td>
-</tr><tr class="detail-block" id="detail-25-9" style="display:none;"><td colspan="6">
+<td>09시</td><td>1</td><td>0</td><td>1</td><td>0원</td><td>274,900원</td><td class="chevron">▾</td>
+</tr><tr class="detail-block" id="detail-25-9" style="display:none;"><td colspan="7">
 <table class="inner-table"><thead><tr><th>이벤트</th><th>구분</th><th>건수</th><th>결제/잠재금액</th></tr></thead><tbody><tr><td class='event-name'>환공포 리쥬란힐러</td><td class='consult'>상담신청</td><td>1건</td><td class='potential'>274,900원(잠재)</td></tr></tbody></table>
 </td></tr><tr class="hour-row" data-target="detail-25-10" data-count="0">
-<td>10시</td><td>0</td><td>0</td><td>0</td><td>0원</td><td class="chevron"></td>
+<td>10시</td><td>0</td><td>0</td><td>0</td><td>0원</td><td>0원</td><td class="chevron"></td>
 </tr><tr class="hour-row" data-target="detail-25-11" data-count="5">
-<td>11시</td><td>5</td><td>0</td><td>5</td><td>1,814,800원</td><td class="chevron">▾</td>
-</tr><tr class="detail-block" id="detail-25-11" style="display:none;"><td colspan="6">
+<td>11시</td><td>5</td><td>0</td><td>5</td><td>0원</td><td>1,814,800원</td><td class="chevron">▾</td>
+</tr><tr class="detail-block" id="detail-25-11" style="display:none;"><td colspan="7">
 <table class="inner-table"><thead><tr><th>이벤트</th><th>구분</th><th>건수</th><th>결제/잠재금액</th></tr></thead><tbody><tr><td class='event-name'>고정&재생 팔자주름 완성_팔자주름필러,쥬베룩볼륨,팔자전용실</td><td class='consult'>상담신청</td><td>2건</td><td class='potential'>1,100,000원(잠재)</td></tr><tr><td class='event-name'>눈밑꺼짐Cell주사_쥬베룩&자가혈 줄기세포</td><td class='consult'>상담신청</td><td>1건</td><td class='potential'>197,900원(잠재)</td></tr><tr><td class='event-name'>피부 맞춤형 색소 지우개_토닝2종</td><td class='consult'>상담신청</td><td>1건</td><td class='potential'>242,000원(잠재)</td></tr><tr><td class='event-name'>환공포 리쥬란힐러</td><td class='consult'>상담신청</td><td>1건</td><td class='potential'>274,900원(잠재)</td></tr></tbody></table>
 </td></tr><tr class="hour-row" data-target="detail-25-12" data-count="2">
-<td>12시</td><td>2</td><td>0</td><td>2</td><td>395,800원</td><td class="chevron">▾</td>
-</tr><tr class="detail-block" id="detail-25-12" style="display:none;"><td colspan="6">
+<td>12시</td><td>2</td><td>0</td><td>2</td><td>0원</td><td>395,800원</td><td class="chevron">▾</td>
+</tr><tr class="detail-block" id="detail-25-12" style="display:none;"><td colspan="7">
 <table class="inner-table"><thead><tr><th>이벤트</th><th>구분</th><th>건수</th><th>결제/잠재금액</th></tr></thead><tbody><tr><td class='event-name'>눈밑꺼짐Cell주사_쥬베룩&자가혈 줄기세포</td><td class='consult'>상담신청</td><td>2건</td><td class='potential'>395,800원(잠재)</td></tr></tbody></table>
 </td></tr><tr class="hour-row" data-target="detail-25-13" data-count="1">
-<td>13시</td><td>1</td><td>0</td><td>1</td><td>472,900원</td><td class="chevron">▾</td>
-</tr><tr class="detail-block" id="detail-25-13" style="display:none;"><td colspan="6">
+<td>13시</td><td>1</td><td>0</td><td>1</td><td>0원</td><td>472,900원</td><td class="chevron">▾</td>
+</tr><tr class="detail-block" id="detail-25-13" style="display:none;"><td colspan="7">
 <table class="inner-table"><thead><tr><th>이벤트</th><th>구분</th><th>건수</th><th>결제/잠재금액</th></tr></thead><tbody><tr><td class='event-name'>스킨부스터.zip_리쥬란힐러,쥬베룩볼륨,쥬베룩스킨</td><td class='consult'>상담신청</td><td>1건</td><td class='potential'>472,900원(잠재)</td></tr></tbody></table>
 </td></tr><tr class="hour-row" data-target="detail-25-14" data-count="0">
-<td>14시</td><td>0</td><td>0</td><td>0</td><td>0원</td><td class="chevron"></td>
+<td>14시</td><td>0</td><td>0</td><td>0</td><td>0원</td><td>0원</td><td class="chevron"></td>
 </tr><tr class="hour-row" data-target="detail-25-15" data-count="4">
-<td>15시</td><td>4</td><td>0</td><td>4</td><td>1,264,800원</td><td class="chevron">▾</td>
-</tr><tr class="detail-block" id="detail-25-15" style="display:none;"><td colspan="6">
+<td>15시</td><td>4</td><td>0</td><td>4</td><td>0원</td><td>1,264,800원</td><td class="chevron">▾</td>
+</tr><tr class="detail-block" id="detail-25-15" style="display:none;"><td colspan="7">
 <table class="inner-table"><thead><tr><th>이벤트</th><th>구분</th><th>건수</th><th>결제/잠재금액</th></tr></thead><tbody><tr><td class='event-name'>고정&재생 팔자주름 완성_팔자주름필러,쥬베룩볼륨,팔자전용실</td><td class='consult'>상담신청</td><td>1건</td><td class='potential'>550,000원(잠재)</td></tr><tr><td class='event-name'>눈밑꺼짐Cell주사_쥬베룩&자가혈 줄기세포</td><td class='consult'>상담신청</td><td>1건</td><td class='potential'>197,900원(잠재)</td></tr><tr><td class='event-name'>피부 맞춤형 색소 지우개_토닝2종</td><td class='consult'>상담신청</td><td>1건</td><td class='potential'>242,000원(잠재)</td></tr><tr><td class='event-name'>환공포 리쥬란힐러</td><td class='consult'>상담신청</td><td>1건</td><td class='potential'>274,900원(잠재)</td></tr></tbody></table>
 </td></tr><tr class="hour-row" data-target="detail-25-16" data-count="2">
-<td>16시</td><td>2</td><td>1</td><td>1</td><td>242,000원</td><td class="chevron">▾</td>
-</tr><tr class="detail-block" id="detail-25-16" style="display:none;"><td colspan="6">
-<table class="inner-table"><thead><tr><th>이벤트</th><th>구분</th><th>건수</th><th>결제/잠재금액</th></tr></thead><tbody><tr><td class='event-name'>피부 맞춤형 색소 지우개_토닝2종</td><td class='consult'>상담신청</td><td>1건</td><td class='potential'>242,000원(잠재)</td></tr><tr><td class='event-name'>환공포 리쥬란힐러</td><td class='paid'>앱결제</td><td>1건</td><td>-</td></tr></tbody></table>
+<td>16시</td><td>2</td><td>1</td><td>1</td><td>495,000원</td><td>242,000원</td><td class="chevron">▾</td>
+</tr><tr class="detail-block" id="detail-25-16" style="display:none;"><td colspan="7">
+<table class="inner-table"><thead><tr><th>이벤트</th><th>구분</th><th>건수</th><th>결제/잠재금액</th></tr></thead><tbody><tr><td class='event-name'>피부 맞춤형 색소 지우개_토닝2종</td><td class='consult'>상담신청</td><td>1건</td><td class='potential'>242,000원(잠재)</td></tr><tr><td class='event-name'>환공포 리쥬란힐러</td><td class='paid'>앱결제</td><td>1건</td><td>495,000원</td></tr></tbody></table>
 </td></tr><tr class="hour-row" data-target="detail-25-17" data-count="0">
-<td>17시</td><td>0</td><td>0</td><td>0</td><td>0원</td><td class="chevron"></td>
+<td>17시</td><td>0</td><td>0</td><td>0</td><td>0원</td><td>0원</td><td class="chevron"></td>
 </tr><tr class="hour-row hour-live" data-target="detail-25-18" data-count="1">
-<td>18시</td><td>1</td><td>0</td><td>1</td><td>274,900원</td><td class="chevron">▾</td>
-</tr><tr class="detail-block" id="detail-25-18" style="display:none;"><td colspan="6">
+<td>18시</td><td>1</td><td>0</td><td>1</td><td>0원</td><td>274,900원</td><td class="chevron">▾</td>
+</tr><tr class="detail-block" id="detail-25-18" style="display:none;"><td colspan="7">
 <table class="inner-table"><thead><tr><th>이벤트</th><th>구분</th><th>건수</th><th>결제/잠재금액</th></tr></thead><tbody><tr><td class='event-name'>환공포 리쥬란힐러</td><td class='consult'>상담신청</td><td>1건</td><td class='potential'>274,900원(잠재)</td></tr></tbody></table>
 </td></tr><tr class="hour-row" data-target="detail-25-19" data-count="0">
-<td>19시</td><td>0</td><td>0</td><td>0</td><td>0원</td><td class="chevron"></td>
+<td>19시</td><td>0</td><td>0</td><td>0</td><td>0원</td><td>0원</td><td class="chevron"></td>
 </tr><tr class="hour-row" data-target="detail-25-20" data-count="2">
-<td>20시</td><td>2</td><td>1</td><td>1</td><td>274,900원</td><td class="chevron">▾</td>
-</tr><tr class="detail-block" id="detail-25-20" style="display:none;"><td colspan="6">
-<table class="inner-table"><thead><tr><th>이벤트</th><th>구분</th><th>건수</th><th>결제/잠재금액</th></tr></thead><tbody><tr><td class='event-name'>눈밑꺼짐Cell주사_쥬베룩&자가혈 줄기세포</td><td class='paid'>앱결제</td><td>1건</td><td>-</td></tr><tr><td class='event-name'>환공포 리쥬란힐러</td><td class='consult'>상담신청</td><td>1건</td><td class='potential'>274,900원(잠재)</td></tr></tbody></table>
+<td>20시</td><td>2</td><td>1</td><td>1</td><td>198,000원</td><td>274,900원</td><td class="chevron">▾</td>
+</tr><tr class="detail-block" id="detail-25-20" style="display:none;"><td colspan="7">
+<table class="inner-table"><thead><tr><th>이벤트</th><th>구분</th><th>건수</th><th>결제/잠재금액</th></tr></thead><tbody><tr><td class='event-name'>눈밑꺼짐Cell주사_쥬베룩&자가혈 줄기세포</td><td class='paid'>앱결제</td><td>1건</td><td>198,000원</td></tr><tr><td class='event-name'>환공포 리쥬란힐러</td><td class='consult'>상담신청</td><td>1건</td><td class='potential'>274,900원(잠재)</td></tr></tbody></table>
 </td></tr><tr class="hour-row" data-target="detail-25-21" data-count="0">
-<td>21시</td><td>0</td><td>0</td><td>0</td><td>0원</td><td class="chevron"></td>
+<td>21시</td><td>0</td><td>0</td><td>0</td><td>0원</td><td>0원</td><td class="chevron"></td>
 </tr><tr class="hour-row" data-target="detail-25-22" data-count="0">
-<td>22시</td><td>0</td><td>0</td><td>0</td><td>0원</td><td class="chevron"></td>
+<td>22시</td><td>0</td><td>0</td><td>0</td><td>0원</td><td>0원</td><td class="chevron"></td>
 </tr><tr class="hour-row" data-target="detail-25-23" data-count="1">
-<td>23시</td><td>1</td><td>1</td><td>0</td><td>0원</td><td class="chevron">▾</td>
-</tr><tr class="detail-block" id="detail-25-23" style="display:none;"><td colspan="6">
-<table class="inner-table"><thead><tr><th>이벤트</th><th>구분</th><th>건수</th><th>결제/잠재금액</th></tr></thead><tbody><tr><td class='event-name'>눈밑꺼짐Cell주사_쥬베룩&자가혈 줄기세포</td><td class='paid'>앱결제</td><td>1건</td><td>-</td></tr></tbody></table>
+<td>23시</td><td>1</td><td>1</td><td>0</td><td>198,000원</td><td>0원</td><td class="chevron">▾</td>
+</tr><tr class="detail-block" id="detail-25-23" style="display:none;"><td colspan="7">
+<table class="inner-table"><thead><tr><th>이벤트</th><th>구분</th><th>건수</th><th>결제/잠재금액</th></tr></thead><tbody><tr><td class='event-name'>눈밑꺼짐Cell주사_쥬베룩&자가혈 줄기세포</td><td class='paid'>앱결제</td><td>1건</td><td>198,000원</td></tr></tbody></table>
 </td></tr>
-<tr class="total-row"><td>합계</td><td>20</td><td>3</td><td>17</td><td>5,289,900원</td><td></td></tr>
+<tr class="total-row"><td>합계</td><td>20</td><td>3</td><td>17</td><td>891,000원</td><td>5,289,900원</td><td></td></tr>
 </tbody>
 </table>
 </div>
@@ -316,47 +320,48 @@
 </section>
 
 <section>
-  <div class="section-head"><span class="num-badge">4</span><h2>참고 — 이벤트별 주간 비교 (25.07.09~15 vs 26.07.08~14)</h2></div>
+  <div class="section-head"><span class="num-badge">4</span><h2>참고 — 이벤트별 주간 비교 (방송일 ±3일, 요일 맞춤: 작년 25.07.12~18 vs 올해 26.07.11~17)</h2></div>
+  <p class="desc">방송 전후 대칭 7일 구간(토~금, 방송일 포함) — 작년은 요일을 맞춰 하루 밀린 날짜로 비교 · 단가(원/PU) 컬럼 추가 · <span style="color:#1f6f4f;font-weight:700;">초록</span>: 전환율 1위(선남은인디언) · <span style="color:#c0392b;font-weight:700;">빨강</span>: 전환율이 작년보다 하락한 이벤트</p>
   <div class="table-scroll">
   
 <table>
 <thead>
-<tr><th rowspan="2">이벤트</th><th colspan="4">작년 (25.07.09~15)</th><th colspan="4">올해 (26.07.08~14)</th></tr>
-<tr><th>PU</th><th>SU</th><th>전환율</th><th>CPV</th><th>PU</th><th>SU</th><th>전환율</th><th>CPV</th></tr>
+<tr><th rowspan="2">이벤트</th><th colspan="5">작년 (25.07.12~18)</th><th colspan="5">올해 (26.07.11~17)</th></tr>
+<tr><th>PU</th><th>SU</th><th>전환율</th><th>단가</th><th>CPV</th><th>PU</th><th>SU</th><th>전환율</th><th>단가</th><th>CPV</th></tr>
 </thead>
 <tbody>
 <tr>
 <td class="event-name">쥬베룩&자가혈 눈밑꺼짐주사</td>
-<td>748</td><td>19</td><td>2.54%</td><td>407,240원</td>
-<td>1,598</td><td>35</td><td>2.19%</td><td>1,799,630원</td>
-</tr><tr>
+<td>829</td><td>20</td><td>2.41%</td><td>442원</td><td>366,800원</td>
+<td>1,509</td><td>37</td><td>2.45%</td><td>1,022원</td><td>1,542,940원</td>
+</tr><tr class="row-warning">
 <td class="event-name">환공포 리쥬란힐러</td>
-<td>892</td><td>17</td><td>1.91%</td><td>786,320원</td>
-<td>1,464</td><td>16</td><td>1.09%</td><td>787,310원</td>
-</tr><tr>
+<td>846</td><td>22</td><td>2.60%</td><td>872원</td><td>737,670원</td>
+<td>1,418</td><td>24</td><td>1.69%</td><td>515원</td><td>730,400원</td>
+</tr><tr class="row-warning">
 <td class="event-name">피부 진단 후 선택하는 스킨부스터.zip_리쥬란힐러,쥬베룩,스킨바이브</td>
-<td>588</td><td>10</td><td>1.70%</td><td>279,100원</td>
-<td>939</td><td>14</td><td>1.49%</td><td>633,220원</td>
+<td>537</td><td>15</td><td>2.79%</td><td>787원</td><td>422,670원</td>
+<td>935</td><td>14</td><td>1.50%</td><td>648원</td><td>605,630원</td>
 </tr><tr>
 <td class="event-name">피부 진단 후 맞춤형 색소 지우개_토닝2종</td>
-<td>446</td><td>7</td><td>1.57%</td><td>111,930원</td>
-<td>530</td><td>12</td><td>2.26%</td><td>445,920원</td>
+<td>422</td><td>10</td><td>2.37%</td><td>328원</td><td>138,350원</td>
+<td>559</td><td>11</td><td>1.97%</td><td>897원</td><td>501,180원</td>
 </tr><tr>
 <td class="event-name">내 피부에 기준이 되는 우마카세리프팅_울쎄라피프라임,써마지FLX,티타늄2</td>
-<td>0</td><td>0</td><td>0.00%</td><td>0원</td>
-<td>503</td><td>3</td><td>0.60%</td><td>306,910원</td>
+<td>0</td><td>0</td><td>0.00%</td><td>0원</td><td>0원</td>
+<td>471</td><td>8</td><td>1.70%</td><td>717원</td><td>337,760원</td>
 </tr><tr>
 <td class="event-name">고정&재생 팔자주름 완성_팔자주름필러,쥬베룩볼륨,팔자전용실</td>
-<td>702</td><td>10</td><td>1.42%</td><td>172,970원</td>
-<td>451</td><td>11</td><td>2.44%</td><td>490,780원</td>
-</tr><tr>
+<td>650</td><td>11</td><td>1.69%</td><td>308원</td><td>200,500원</td>
+<td>456</td><td>12</td><td>2.63%</td><td>1,072원</td><td>488,780원</td>
+</tr><tr class="row-positive">
 <td class="event-name">선남은인디언_서브시전,잼버실,쥬베룩볼륨_인디언주름_자연스러운볼륨&빠른개선</td>
-<td>0</td><td>0</td><td>0.00%</td><td>0원</td>
-<td>411</td><td>17</td><td>4.14%</td><td>1,139,680원</td>
+<td>0</td><td>0</td><td>0.00%</td><td>0원</td><td>0원</td>
+<td>419</td><td>18</td><td>4.30%</td><td>2,390원</td><td>1,001,450원</td>
 </tr><tr>
 <td class="event-name">예신추천_빛이 머금은 얼굴_티타늄리프팅&스킨바이브&스킨보톡스</td>
-<td>0</td><td>0</td><td>0.00%</td><td>0원</td>
-<td>126</td><td>4</td><td>3.17%</td><td>151,020원</td>
+<td>0</td><td>0</td><td>0.00%</td><td>0원</td><td>0원</td>
+<td>163</td><td>4</td><td>2.45%</td><td>1,388원</td><td>226,230원</td>
 </tr>
 </tbody>
 </table>
@@ -365,7 +370,7 @@
 </section>
 
 <footer>
-  데이터 출처: OV_CPV(이벤트 일별 조회/전환/CPV), 우유빛의원·전체의사_성과보기(병원·의사페이지 일별), 상담_관리(신청건별 상세) · 결제금액은 앱결제 확정 건만 실제 옵션가 합산, 잠재가치는 상담신청(미결제) 건에 이벤트 대표가(할인가)를 매칭한 추정치 · 작년 데이터는 일부 이벤트명 상이로 잠재가치 매칭 불가 항목 존재
+  데이터 출처: OV_CPV(이벤트 일별 조회/전환/CPV), 우유빛의원·전체의사_성과보기(병원·의사페이지 일별), 상담_관리(신청건별 상세) · 결제금액은 올해는 메모란 옵션가, 작년(25.07.15)은 수기 확인된 실제 결제금액(환공포 리쥬란힐러 495,000원, 눈밑꺼짐Cell주사 198,000원×2건) 기준 · 잠재가치는 상담신청(미결제) 건에 이벤트 대표가(할인가)를 매칭한 추정치 · 작년 데이터는 일부 이벤트명 상이로 잠재가치 매칭 불가 항목 존재
 </footer>
 
 </div>
@@ -389,11 +394,11 @@ function makeCombinedChart() {
     data: {
       labels: labels,
       datasets: [
-        { type: 'bar', label: '이벤트 조회수(PU)', data: eventPU, backgroundColor: 'rgba(163,74,47,0.55)', yAxisID: 'yPU', order: 3 },
-        { type: 'bar', label: '병원·의사 조회수(이재운 제외, PU)', data: hospPU, backgroundColor: 'rgba(138,109,31,0.55)', yAxisID: 'yPU', order: 4 },
         { type: 'line', label: '이벤트 상담신청(SU)', data: eventSU, borderColor: '#a34a2f', backgroundColor: '#a34a2f', borderWidth: 2.5, pointRadius: (ctx) => ctx.dataIndex===13 ? 6 : 3, tension: 0.25, yAxisID: 'ySU', order: 0 },
         { type: 'line', label: '병원·의사 상담신청(SU)', data: hospSU, borderColor: '#1f6f4f', backgroundColor: '#1f6f4f', borderWidth: 2.5, pointRadius: (ctx) => ctx.dataIndex===13 ? 6 : 3, tension: 0.25, yAxisID: 'ySU', order: 1 },
-        { type: 'line', label: '이재운 원장님 조회수(PU)', data: docPU, borderColor: '#2f5fa3', backgroundColor: '#2f5fa3', borderWidth: 2, borderDash: [5,3], pointRadius: (ctx) => (ctx.dataIndex===8 || ctx.dataIndex===13) ? 6 : 2, tension: 0.25, yAxisID: 'yDoc', order: 2 }
+        { type: 'bar', label: '이벤트 조회수(PU)', data: eventPU, backgroundColor: 'rgba(163,74,47,0.55)', yAxisID: 'yPU', order: 2 },
+        { type: 'bar', label: '병원·의사 조회수(이재운 제외, PU)', data: hospPU, backgroundColor: 'rgba(138,109,31,0.55)', yAxisID: 'yPU', order: 3 },
+        { type: 'line', label: '이재운 원장님 조회수(PU)', data: docPU, borderColor: '#2f5fa3', backgroundColor: '#2f5fa3', borderWidth: 2, borderDash: [5,3], pointRadius: (ctx) => (ctx.dataIndex===8 || ctx.dataIndex===13) ? 6 : 2, tension: 0.25, yAxisID: 'yDoc', order: 4 }
       ]
     },
     options: {
